@@ -8,6 +8,8 @@ Sejak 2019 aku bikin aplikasi yang beneran dipakai — kasir, dompet digital, e-
 <p align="left">
   <a href="https://feggydev.web.id"><img src="https://img.shields.io/badge/Portofolio-feggydev.web.id-FF4D00?style=for-the-badge&logoColor=white" alt="Portofolio"></a>
   <a href="https://wa.me/628872285066"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <img src="https://img.shields.io/badge/Status-Terima%20proyek%20baru-1DB954?style=for-the-badge" alt="Open to work">
+  <img src="https://komarev.com/ghpvc/?username=feggy&style=for-the-badge&color=6b6a65&label=Dilihat" alt="Profile views">
 </p>
 
 ---
@@ -30,7 +32,6 @@ Aku tangani menyeluruh: dari desain, aplikasi, sampai server.
 | **Kasir Sakti** | Aplikasi kasir warung &amp; toko kecil, tetap jalan tanpa internet | [Play Store](https://play.google.com/store/apps/details?id=id.kasirsakti.app) · [kasirsakti.id](https://kasirsakti.id) |
 | **Sissi POS** | Kasir untuk kuliner, ritel, jasa, dan penyewaan | [Play Store](https://play.google.com/store/apps/details?id=id.sissi.pos) · [sissi.id](https://www.sissi.id) |
 | **PilihFotomu** | Booking multi-fotografer + aplikasi pilih foto otomatis | [pilihfotomu.id](https://pilihfotomu.id) |
-| **ER Tour &amp; Travel** | Aplikasi tabungan umroh + tombol SOS jamaah | — |
 
 > Lihat selengkapnya (12+ karya) di **[feggydev.web.id](https://feggydev.web.id)**
 
@@ -54,6 +55,18 @@ Aku tangani menyeluruh: dari desain, aplikasi, sampai server.
 ### 🧭 Pengalaman
 
 **Shieldtag** (2023–kini) · **Lime Commerce** (2022–kini) · **Aplikasi Kreasi Indonesia** (2024–2025) · **Sprint Asia Technology** (2019–2022 — Bayarind &amp; Pasarind POS)
+
+---
+
+### 📊 GitHub
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=feggy&show_icons=true&hide_border=true&title_color=FF4D00&icon_color=FF4D00&text_color=333333&bg_color=F3F2EE" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=feggy&layout=compact&hide_border=true&title_color=FF4D00&text_color=333333&bg_color=F3F2EE&langs_count=8" alt="Top Languages" />
+</p>
+<p align="left">
+  <img height="165" src="https://streak-stats.demolab.com/?user=feggy&hide_border=true&ring=FF4D00&fire=FF4D00&currStreakLabel=FF4D00&sideLabels=333333&dates=777777&background=F3F2EE&stroke=D6D4CC&sideNums=333333&currStreakNum=333333&dayLabels=333333" alt="GitHub Streak" />
+</p>
 
 ---
 
