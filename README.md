@@ -7,7 +7,7 @@ Sejak 2019 aku bikin aplikasi yang beneran dipakai — kasir, dompet digital, e-
 
 <p align="left">
   <a href="https://feggydev.web.id"><img src="https://img.shields.io/badge/Portofolio-feggydev.web.id-FF4D00?style=for-the-badge&logoColor=white" alt="Portofolio"></a>
-  <a href="https://wa.me/628872285066"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://wa.me/6285272378932"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <img src="https://img.shields.io/badge/Status-Terima%20proyek%20baru-1DB954?style=for-the-badge" alt="Open to work">
   <img src="https://komarev.com/ghpvc/?username=feggy&style=for-the-badge&color=6b6a65&label=Dilihat" alt="Profile views">
 </p>
